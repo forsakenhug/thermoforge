@@ -1,0 +1,6 @@
+name,kind,supply_c,target_c,cp_kw_per_k
+Hot stream H1,hot,180,60,3.2
+Hot stream H2,hot,150,40,1.8
+Cold stream C1,cold,25,135,2.5
+Cold stream C2,cold,80,160,1.5
+Cold stream C3,cold,30,110,1.1
